@@ -1,0 +1,11 @@
+package com.example;
+
+public class DemoApp {
+    public static int divide(int a, int b) {
+        return a / b; // bug
+    }
+
+    public static void main(String[] args) {
+        System.out.println(divide(10,2));
+    }
+}
